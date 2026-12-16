@@ -1,0 +1,11 @@
+{
+  "name": "understudy",
+  "owner": { "name": "understudy contributors" },
+  "plugins": [
+    {
+      "name": "understudy",
+      "source": "./plugins/understudy",
+      "description": "When you run out of Claude usage, Claude Code keeps working on your local model, and switches back when the limit resets."
+    }
+  ]
+}

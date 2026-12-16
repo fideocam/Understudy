@@ -1,0 +1,8 @@
+{
+  "name": "understudy",
+  "version": "0.3.0",
+  "description": "When you run out of Claude usage, Claude Code keeps working on your local model (Ollama, LM Studio, llama.cpp, vLLM), and switches back when the limit resets.",
+  "author": { "name": "understudy contributors" },
+  "license": "MIT",
+  "keywords": ["fallback", "ollama", "local-llm", "rate-limit", "proxy", "lm-studio", "llama.cpp", "vllm"]
+}

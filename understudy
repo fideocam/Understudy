@@ -1,0 +1,7 @@
+#!/usr/bin/env bash
+# Launch Claude Code through the understudy proxy.
+# Override per run, e.g.:  UNDERSTUDY_PORT=9000 UNDERSTUDY_LOCAL_HOST=192.168.1.50 understudy
+ROOT="$(cd "$(dirname "$(readlink -f "${BASH_SOURCE[0]}")")/.." && pwd)"
+URL="$("$ROOT/scripts/ensure-proxy.sh" --print-url)"
+export ANTHROPIC_BASE_URL="$URL"
+exec claude "$@"
